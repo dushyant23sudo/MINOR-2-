@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f3f6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #2c3e50;
+}
+
+.note-input {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.note-input input,
+.note-input textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.note-input textarea {
+    height: 80px;
+    resize: none;
+}
+
+.note-input button {
+    padding: 8px 16px;
+    background-color: #fbbc04;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.note-input button:hover {
+    background-color: #f9a602;
+}
+
+#errorMsg {
+    color: red;
+    font-size: 13px;
+}
+
+.notes-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.note {
+    background: #fff8b3;
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.note h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.note p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.note button {
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.note .edit {
+    background-color: #34a853;
+    color: white;
+}
+
+.note .delete {
+    background-color: #ea4335;
+    color: white;
+    margin-left: 5px;
+}
